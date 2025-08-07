@@ -1,0 +1,15 @@
+image:
+  tag: "v1.0.0"
+
+replicaCount: 3
+
+env:
+  - name: ENV
+    value: "production"
+
+ingress:
+  enabled: true
+  hosts:
+    - host: prod.user.local
+      paths:
+        - /

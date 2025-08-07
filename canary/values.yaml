@@ -1,0 +1,15 @@
+image:
+  tag: "v1.0.1-canary"
+
+replicaCount: 1
+
+env:
+  - name: ENV
+    value: "production"
+
+ingress:
+  enabled: true
+  hosts:
+    - host: canary.user.local
+      paths:
+        - /
